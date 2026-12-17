@@ -1,0 +1,48 @@
+{
+  "user": "MrSinux",
+  "name": "Lohan Ramachandran",
+  "title": "Founder, Sinux Consulting",
+  "kicker": "LOHAN RAMACHANDRAN · KUALA LUMPUR",
+  "status": "BUILDING IN PUBLIC",
+  "thesis": ["I build AI and data systems", "that businesses run on."],
+  "intro": "Founder of [Sinux Consulting](https://www.sinuxgroup.com/consulting), building AI products and websites for businesses in Malaysia and the US. This is where I build in the open.",
+  "links": [
+    ["lohansinux.com", "https://www.lohansinux.com"],
+    ["LinkedIn", "https://www.linkedin.com/in/lohanramachandran/"],
+    ["X", "https://x.com/lohansinux"]
+  ],
+  "header_link": "https://www.lohansinux.com",
+  "buildlog_sub": "Each ships with a README that explains how it works and a DECISIONS.md with the thinking behind it.",
+  "fiscal_year_start_month": 10,
+  "timeline_max": 4,
+  "exclude": [],
+  "builds": {
+    "ReviewFlow": {
+      "name": "ReviewFlow",
+      "platform": "Web",
+      "blurb": "Review routing for local businesses: happy customers go to Google, everyone else to a private feedback inbox.",
+      "demo": "https://reviewflow-mrsinux.vercel.app"
+    },
+    "ClaudeUsageMeter": {
+      "name": "Claude Usage Meter",
+      "platform": "Windows",
+      "blurb": "Your Claude plan usage on the Windows 11 taskbar: a tray ring, a popup and a taskbar strip."
+    },
+    "WebullAutoTakeProfit": {
+      "name": "Webull Auto Take-Profit",
+      "platform": "Windows",
+      "blurb": "Places your take-profit the moment an option buy fills on Webull, with one key to close."
+    },
+    "XiaomiTVHome": {
+      "name": "Xiaomi TV Home",
+      "platform": "Android TV",
+      "blurb": "A calm home screen for a 1 GB Google TV: a 30 KB launcher in plain Java and a no-root debloat."
+    }
+  },
+  "next": {
+    "name": "Tokenrail",
+    "meta": "Windows · sidebar",
+    "prose": "Tokenrail, a screen-edge sidebar for my Claude plan and the APIs I use"
+  },
+  "letter": "Dear reader, I am building in public. Every project ships with a README that explains how it works and a DECISIONS.md with the thinking behind it, so you can judge the reasoning as well as the code. So far: {count_word} projects across {platforms}. Next comes {next}. The year itself is the product."
+}

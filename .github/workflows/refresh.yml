@@ -1,0 +1,50 @@
+name: Refresh profile
+
+# Redraws the profile pictures and README from the account's public repos.
+# Runs every Monday at 09:17 in Kuala Lumpur, by hand, and when the source changes.
+on:
+  schedule:
+    - cron: "17 1 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - profile.json
+      - render.py
+      - fonts/**
+      - requirements.txt
+      - .github/workflows/refresh.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Draw the pictures and README
+        run: python render.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit only if something changed
+        run: |
+          if git diff --quiet -- assets README.md; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets README.md
+          git commit -F .commit-message
+          git push
