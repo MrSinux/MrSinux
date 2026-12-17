@@ -23,10 +23,10 @@
       "blurb": "Review routing for local businesses: happy customers go to Google, everyone else to a private feedback inbox.",
       "demo": "https://reviewflow-mrsinux.vercel.app"
     },
-    "ClaudeUsageMeter": {
-      "name": "Claude Usage Meter",
+    "Tokenrail": {
+      "name": "Tokenrail",
       "platform": "Windows",
-      "blurb": "Your Claude plan usage on the Windows 11 taskbar: a tray ring, a popup and a taskbar strip."
+      "blurb": "A Windows 11 screen-edge sidebar of usage rings: Claude and ChatGPT plan limits, plus Anthropic and OpenAI API spend against your budgets."
     },
     "WebullAutoTakeProfit": {
       "name": "Webull Auto Take-Profit",
@@ -40,9 +40,9 @@
     }
   },
   "next": {
-    "name": "Tokenrail",
-    "meta": "Windows · sidebar",
-    "prose": "Tokenrail, a screen-edge sidebar for my Claude plan and the APIs I use"
+    "name": "AnswerShare",
+    "meta": "Python · AI search",
+    "prose": "AnswerShare, which tracks how often AI answers mention and cite a brand"
   },
   "letter": "Dear reader, I am building in public. Every project ships with a README that explains how it works and a DECISIONS.md with the thinking behind it, so you can judge the reasoning as well as the code. So far: {count_word} projects across {platforms}. Next comes {next}. The year itself is the product."
 }

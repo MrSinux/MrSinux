@@ -13,21 +13,21 @@ Founder of [Sinux Consulting](https://www.sinuxgroup.com/consulting), building A
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/buildlog-dark.svg">
-  <img alt="Build log. Four builds shipped in public since October 2026: ReviewFlow (Web, 28 Oct 2026); Claude Usage Meter (Windows, 17 Nov 2026); Webull Auto Take-Profit (Windows, 27 Nov 2026); Xiaomi TV Home (Android TV, 28 Nov 2026). Next: Tokenrail." src="assets/buildlog-light.svg" width="100%">
+  <img alt="Build log. Four builds shipped in public since October 2026: ReviewFlow (Web, 28 Oct 2026); Tokenrail (Windows, 17 Nov 2026); Webull Auto Take-Profit (Windows, 27 Nov 2026); Xiaomi TV Home (Android TV, 28 Nov 2026). Next: AnswerShare." src="assets/buildlog-light.svg" width="100%">
 </picture>
 
 | Shipped | Build | What it is |
 |---|---|---|
 | Nov&nbsp;2026 | **[Xiaomi TV Home](https://github.com/MrSinux/XiaomiTVHome)**<br><sub>Android TV · Java</sub> | A calm home screen for a 1 GB Google TV: a 30 KB launcher in plain Java and a no-root debloat. |
 | Nov&nbsp;2026 | **[Webull Auto Take-Profit](https://github.com/MrSinux/WebullAutoTakeProfit)**<br><sub>Windows · Python</sub> | Places your take-profit the moment an option buy fills on Webull, with one key to close. |
-| Nov&nbsp;2026 | **[Claude Usage Meter](https://github.com/MrSinux/ClaudeUsageMeter)**<br><sub>Windows · C#</sub> | Your Claude plan usage on the Windows 11 taskbar: a tray ring, a popup and a taskbar strip. |
+| Nov&nbsp;2026 | **[Tokenrail](https://github.com/MrSinux/Tokenrail)**<br><sub>Windows · C#</sub> | A Windows 11 screen-edge sidebar of usage rings: Claude and ChatGPT plan limits, plus Anthropic and OpenAI API spend against your budgets. |
 | Oct&nbsp;2026 | **[ReviewFlow](https://github.com/MrSinux/ReviewFlow)**<br><sub>Web · TypeScript · [live demo](https://reviewflow-mrsinux.vercel.app)</sub> | Review routing for local businesses: happy customers go to Google, everyone else to a private feedback inbox. |
 
 <br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/report-dark.svg">
-  <img alt="Annual Report cover. Interim Report, Dec 2026. Fiscal year October 2026 to September 2027. Key figures: 4 projects shipped (all public on GitHub); 4 languages (C#, Java, Python, TypeScript); 3 platforms (Web, Windows, Android TV); 100% ship with a DECISIONS.md (the reasoning, written down). Letter to shareholders: Dear reader, I am building in public. Every project ships with a README that explains how it works and a DECISIONS.md with the thinking behind it, so you can judge the reasoning as well as the code. So far: four projects across the web, Windows and Android TV. Next comes Tokenrail, a screen-edge sidebar for my Claude plan and the APIs I use. The year itself is the product. Signed Lohan Ramachandran, Founder, Sinux Consulting." src="assets/report-light.svg" width="100%">
+  <img alt="Annual Report cover. Interim Report, Dec 2026. Fiscal year October 2026 to September 2027. Key figures: 4 projects shipped (all public on GitHub); 4 languages (C#, Java, Python, TypeScript); 3 platforms (Web, Windows, Android TV); 100% ship with a DECISIONS.md (the reasoning, written down). Letter to shareholders: Dear reader, I am building in public. Every project ships with a README that explains how it works and a DECISIONS.md with the thinking behind it, so you can judge the reasoning as well as the code. So far: four projects across the web, Windows and Android TV. Next comes AnswerShare, which tracks how often AI answers mention and cite a brand. The year itself is the product. Signed Lohan Ramachandran, Founder, Sinux Consulting." src="assets/report-light.svg" width="100%">
 </picture>
 
 <sub>These pictures are drawn by [render.py](render.py) from this account's public repos and redrawn every Monday by a GitHub Action. Type: Instrument Serif, Inter and JetBrains Mono, under the SIL Open Font License.</sub>
