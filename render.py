@@ -386,7 +386,8 @@ def figures(data: dict) -> list[tuple[str, str, str]]:
 
 
 def letter_text(profile: dict, data: dict) -> str:
-    plats = ["the web" if p == "Web" else p for p in data["platforms"]]
+    in_prose = {"Web": "the web", "Terminal": "the terminal"}
+    plats = [in_prose.get(p, p) for p in data["platforms"]]
     nxt = profile.get("next") or {}
     text = profile["letter"].format(
         count_word=count_word(len(data["builds"])),

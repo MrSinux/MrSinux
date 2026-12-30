@@ -17,6 +17,13 @@
   "timeline_max": 4,
   "exclude": [],
   "builds": {
+    "AnswerShare": {
+      "name": "AnswerShare",
+      "shipped": "2026-12-31",
+      "platform": "Terminal",
+      "blurb": "Tracks how often AI answers name a brand and cite its site: three tries per question, 95% ranges, a check against your own analytics, and a Monday memo.",
+      "demo": "https://mrsinux.github.io/AnswerShare/"
+    },
     "ReviewFlow": {
       "name": "ReviewFlow",
       "platform": "Web",
@@ -40,9 +47,9 @@
     }
   },
   "next": {
-    "name": "AnswerShare",
-    "meta": "Python · AI search",
-    "prose": "AnswerShare, which tracks how often AI answers mention and cite a brand"
+    "name": "Handrail",
+    "meta": "Rust · Windows, then Mac",
+    "prose": "Handrail, which turns the edges of a trackpad into sliders that learn your hand"
   },
   "letter": "Dear reader, I am building in public. Every project ships with a README that explains how it works and a DECISIONS.md with the thinking behind it, so you can judge the reasoning as well as the code. So far: {count_word} projects across {platforms}. Next comes {next}. The year itself is the product."
 }
