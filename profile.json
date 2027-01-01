@@ -40,10 +40,10 @@
       "platform": "Windows",
       "blurb": "Places your take-profit the moment an option buy fills on Webull, with one key to close."
     },
-    "XiaomiTVHome": {
-      "name": "Xiaomi TV Home",
+    "Loungescreen": {
+      "name": "Loungescreen",
       "platform": "Android TV",
-      "blurb": "A calm home screen for a 1 GB Google TV: a 30 KB launcher in plain Java and a no-root debloat."
+      "blurb": "A calm home screen for a 1 GB Google TV: twenty looks in plain Java and a no-root debloat."
     }
   },
   "next": {
